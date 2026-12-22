@@ -9,3 +9,7 @@
 .resume-biography .mb-16 { margin-bottom: 2.5rem; }
 .hbb-section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
 .hbb-section .mt-16.container { margin-top: 0; }
+
+/* Seven contact icons on one row */
+.resume-biography .flex-wrap.justify-center.gap-4 { gap: 0.5rem; }
+.resume-biography .flex-wrap.justify-center.gap-4 > a { width: 2.75rem; height: 2.75rem; }

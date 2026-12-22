@@ -9,22 +9,30 @@ postnominals:
   - PhD
 role: Research Engineer
 bio: |
-  I am a research engineer at CIRA, the Italian Aerospace Research Centre,
-  where I work on algorithms and technologies for prototyping modern
-  communication systems for the aerospace environment. I also teach wireless
-  systems at the universities of Naples Parthenope and Naples Federico II.
+  I am a research engineer at CIRA, the Italian Aerospace Research Centre.
+  I work on radio systems in which the propagation environment is designed
+  together with the transmitter and the receiver, mainly through
+  reconfigurable intelligent surfaces and space-time-coded metasurfaces.
 
-  My research focuses on reconfigurable intelligent surfaces, signal and array
-  processing for mobile communications, and physical-layer security.
-  I am an IEEE Senior Member, Associate Editor of IEEE Signal Processing
-  Letters, and Secretary of the IEEE AESS technical panel on Glue Technologies
-  for Space Systems.
+  I follow problems along the whole chain: signal models that respect the
+  physics of the hardware, full-wave electromagnetic simulation, prototypes
+  and software-defined radio. The applications come from aerospace: links for
+  drones, aircraft and satellites, often over fast-varying or hostile channels.
+
+  I contribute to the open-source electromagnetic solver
+  [Palace](https://github.com/awslabs/palace) and teach wireless systems at
+  the universities of Naples Parthenope and Federico II. I am an IEEE Senior
+  Member, Associate Editor of IEEE Signal Processing Letters, and Secretary of
+  the IEEE AESS technical panel on Glue Technologies for Space Systems.
 
 affiliations:
   - name: CIRA – Italian Aerospace Research Centre
     url: https://www.cira.it
 
 links:
+  - icon: hero/envelope
+    url: mailto:ivan.iudice@gmail.com
+    label: E-mail
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=Bcse9yQAAAAJ
     label: Google Scholar
@@ -45,9 +53,11 @@ links:
     label: Matrix
 
 interests:
-  - Reconfigurable intelligent surfaces
-  - Signal and array processing for mobile communications
-  - Physical-layer security for communications
+  - Reconfigurable intelligent surfaces and space-time-coded metasurfaces
+  - Signal processing over time-varying wireless channels
+  - Computational electromagnetics
+  - Software-defined radio
+  - Physical-layer security
 
 education:
   - degree: PhD in Information Technology and Electrical Engineering
