@@ -52,6 +52,7 @@ interests:
 education:
   - degree: PhD in Information Technology and Electrical Engineering
     institution: Università di Napoli Federico II
+    year: 2014–2017
     start: "2014"
     end: "2017"
     summary: |
@@ -59,6 +60,7 @@ education:
       channels*. Supervisor: Prof. Giacinto Gelli.
   - degree: Master's degree in Telecommunications Engineering
     institution: Università di Napoli Federico II
+    year: 2008–2010
     start: "2008"
     end: "2010"
     summary: |
@@ -67,6 +69,7 @@ education:
       Dr. Giovanni Iadarola, Prof. Angelo Liseno.
   - degree: Bachelor's degree in Telecommunications Engineering
     institution: Università di Napoli Federico II
+    year: 2005–2008
     start: "2005"
     end: "2008"
     summary: |

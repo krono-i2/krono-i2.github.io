@@ -41,12 +41,15 @@ sections:
     content:
       title: Open-source software
       text: |-
+        **[gr-CycloDSP](https://github.com/krono-i2/gr-CycloDSP)**, cyclostationary signal analysis for GNU Radio\
+        Blocks to estimate cyclic and conjugate cyclic correlation functions ([paper](/publications/dar-2024/)).
+
+        **[gr-spoof1090](https://github.com/krono-i2/gr-spoof1090)**, ADS-B encoder and modulator for GNU Radio\
+        Developed for a cloud-assisted ADS-B network for UAVs ([paper](/publications/gel-2022/)).
+
         **[Palace](https://github.com/awslabs/palace)**, parallel 3D finite element solver for computational electromagnetics by Amazon Web Services\
         Contributions merged upstream: rational surface impedance boundary condition for frequency-dispersive surfaces; far-field extraction on interior surfaces; plane-wave excitation with the total-field/scattered-field formulation, with bistatic and monostatic radar cross section.
 
         **[MFEM](https://mfem.org)**, finite element library\
         Correction of the assembly of point sources for high-order elements.
-
-        **CycloDSP**, cyclostationary signal analysis tool for GNU Radio\
-        Presented at the 2024 IEEE Aerospace Conference ([paper](/publications/dar-2024/)).
 ---

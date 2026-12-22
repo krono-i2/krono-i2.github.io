@@ -14,6 +14,7 @@ Every push to `main` builds and deploys the site to GitHub Pages.
 | Publications | `publications.bib` |
 | Projects, teaching, service | `content/projects/_index.md`, `content/teaching.md`, `content/service.md` |
 | Menu | `config/_default/menus.yaml` |
+| Layout fixes on top of the theme | `assets/css/custom.css` |
 
 ## Adding publications
 

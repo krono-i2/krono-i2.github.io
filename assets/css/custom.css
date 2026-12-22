@@ -1,0 +1,11 @@
+/* Small fixes on top of the HugoBlox theme */
+
+/* Education cards: one per row */
+.resume-biography .grid.xl\:grid-cols-3 { grid-template-columns: 1fr; gap: 1rem; }
+.resume-biography .grid.xl\:grid-cols-3 .group { padding: 1rem 1.5rem; }
+
+/* Less empty space around and inside the sections */
+.resume-biography { padding-top: 1.5rem; padding-bottom: 0; }
+.resume-biography .mb-16 { margin-bottom: 2.5rem; }
+.hbb-section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.hbb-section .mt-16.container { margin-top: 0; }
