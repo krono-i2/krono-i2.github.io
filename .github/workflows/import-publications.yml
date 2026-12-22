@@ -68,7 +68,7 @@ jobs:
         if: ${{ hashFiles('publications.bib') != '' }}
         run: |
           echo "🚀 Starting publication import..."
-          academic import publications.bib content/publications/ --compact --verbose
+          python scripts/import_publications.py
           echo "✅ Publication import completed successfully"
 
           # Verify that files were created

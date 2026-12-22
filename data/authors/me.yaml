@@ -2,115 +2,124 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
-  pronouns: he/him
+  display: Ivan Iudice
+  given: Ivan
+  family: Iudice
 postnominals:
   - PhD
-  - MIEEE
-status:
-  icon: "☕️"
-role: Senior AI Research Scientist
+role: Research Engineer
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  I am a research engineer at CIRA, the Italian Aerospace Research Centre,
+  where I work on algorithms and technologies for prototyping modern
+  communication systems for the aerospace environment. I also teach wireless
+  systems at the universities of Naples Parthenope and Naples Federico II.
+
+  My research focuses on reconfigurable intelligent surfaces, signal and array
+  processing for mobile communications, and physical-layer security.
+  I am an IEEE Senior Member, Associate Editor of IEEE Signal Processing
+  Letters, and Secretary of the IEEE AESS technical panel on Glue Technologies
+  for Space Systems.
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: CIRA – Italian Aerospace Research Centre
+    url: https://www.cira.it
 
 links:
-  - icon: at-symbol
-    url: mailto:alex.johnson@example.com
-    label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
-  - icon: brands/github
-    url: https://github.com/example
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
+    url: https://scholar.google.com/citations?user=Bcse9yQAAAAJ
+    label: Google Scholar
   - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://orcid.org/0000-0001-8504-7075
+    label: ORCID
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Ivan_Iudice
+    label: ResearchGate
+  - icon: brands/github
+    url: https://github.com/krono-i2
+    label: GitHub
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/ivaniudice
+    label: LinkedIn
+  - icon: brands/matrix
+    url: https://matrix.to/#/@krono86:matrix.org
+    label: Matrix
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Reconfigurable intelligent surfaces
+  - Signal and array processing for mobile communications
+  - Physical-layer security for communications
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
+  - degree: PhD in Information Technology and Electrical Engineering
+    institution: Università di Napoli Federico II
+    start: "2014"
+    end: "2017"
     summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+      Thesis: *Equalization of CPM signals over doubly-selective aeronautical
+      channels*. Supervisor: Prof. Giacinto Gelli.
+  - degree: Master's degree in Telecommunications Engineering
+    institution: Università di Napoli Federico II
+    start: "2008"
+    end: "2010"
+    summary: |
+      Thesis: *Un nuovo approccio alla stima della direzione d'arrivo*.
+      Supervisors: Prof. Amedeo Capozzoli, Dr. Claudio Curcio,
+      Dr. Giovanni Iadarola, Prof. Angelo Liseno.
+  - degree: Bachelor's degree in Telecommunications Engineering
+    institution: Università di Napoli Federico II
+    start: "2005"
+    end: "2008"
+    summary: |
+      Thesis: *La trasformata di Radon near-field per la tomografia delle aree
+      vegetate*. Supervisors: Prof. Amedeo Capozzoli, Dr. Claudio Curcio,
+      Prof. Angelo Liseno.
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Research Engineer
+    org: CIRA – Italian Aerospace Research Centre, Capua, Italy
+    start: "2012"
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      Research and development of algorithms and technologies for prototyping
+      modern communication systems to be used in the aerospace environment.
+      See the [projects](/projects/) page.
+  - role: System Engineer
+    org: PNRA – National Antarctic Research Program
+    start: "2019"
+    end: "2020"
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
-
-skills:
-  - name: Technical Skills
-    items:
-      - label: Python
-        level: 5
-      - label: Machine Learning
-        level: 5
-      - label: Cloud Computing
-        level: 4
-  - name: Research & Communication
-    items:
-      - label: Academic Writing
-        level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
-
-languages:
-  - name: English
-    level: 5
-    label: Native
-  - name: Spanish
-    level: 4
-    label: Fluent
+      Design, integration and installation of remote stations for monitoring
+      nanoclimatic parameters in Antarctic cryptoendolithic communities
+      (project 2015/AZ1.02). The stations were installed throughout the
+      Victoria Valley during the XXXV Italian Antarctic summer campaign,
+      relying on the Mario Zucchelli Station logistics.
+  - role: System Engineer
+    org: CIRA – Italian Aerospace Research Centre, Capua, Italy
+    start: "2011"
+    end: "2012"
+    summary: |
+      Analysis of the main critical issues of beyond line-of-sight
+      communications of unmanned aerial vehicles, and identification of
+      methods based on the software-defined radio paradigm (TECVOL-II project).
+  - role: System Engineer at Selex Galileo
+    org: Info Solution S.p.A., Vimodrone (Milano), Italy
+    end: "2011"
+    summary: |
+      Design and test of range estimation algorithms for infra-red search and
+      track (IRST) on-board systems.
 
 awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
+  - title: Best Paper Award, Satellite Track
+    awarder: IEEE COMNETSAT 2023, Malang, Indonesia
+    date: "2023"
+    url: /publications/dar-2023-a/
+    summary: |
+      For *Exploiting Doppler Diversity for Inter-satellite Multiple Access in
+      Massive LEO Constellations*.
+    icon: hero/trophy
+  - title: Best Idea in Response to COVID-19 Outbreak in Italy
+    awarder: IEEE CommSoc/VTS Italian Chapter
+    date: "2020"
+    summary: |
+      For the project *Safe and reliable public transportation systems*
+      (SALUTARY).
     icon: hero/trophy
